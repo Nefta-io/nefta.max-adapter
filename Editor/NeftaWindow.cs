@@ -130,19 +130,63 @@ namespace NeftaCustomAdapter.Editor
 
         private string GetEditorVersion()
         {
-            var guids = AssetDatabase.FindAssets("NeftaPlugin");
+            var dllPath = ResolveNeftaPluginPath();
+            if (dllPath == null)
+            {
+                return null;
+            }
+
+            var versionInfo = FileVersionInfo.GetVersionInfo(dllPath);
+            var version = versionInfo.FileVersion;
+            var lastDotIndex = version.LastIndexOf('.');
+            return lastDotIndex > 0 ? version.Substring(0, lastDotIndex) : version;
+        }
+
+        private string ResolveNeftaPluginPath()
+        {
+            var scriptPath = AssetDatabase.GetAssetPath(MonoScript.FromScriptableObject(this));
+            var editorDirectory = Path.GetDirectoryName(scriptPath);
+            var adapterRoot = editorDirectory != null ? Path.GetDirectoryName(editorDirectory) : null;
+            if (!string.IsNullOrEmpty(adapterRoot))
+            {
+                var besideScript = ToPhysicalPath(adapterRoot.Replace('\\', '/') + "/Plugins/NeftaPlugin.dll");
+                if (File.Exists(besideScript))
+                {
+                    return besideScript;
+                }
+            }
+            
+            var guids = AssetDatabase.FindAssets("NeftaPlugin", new[] { "Assets", "Packages" });
             foreach (var guid in guids)
             {
                 var path = AssetDatabase.GUIDToAssetPath(guid);
-                if (path.EndsWith(".dll"))
+                if (!path.EndsWith(".dll"))
                 {
-                    var versionInfo = FileVersionInfo.GetVersionInfo(path);
-                    var version = versionInfo.FileVersion;
-                    var lastDotIndex = version.LastIndexOf('.');
-                    return lastDotIndex > 0 ? version.Substring(0, lastDotIndex) : version;
+                    continue;
+                }
+
+                var physicalPath = ToPhysicalPath(path);
+                if (File.Exists(physicalPath))
+                {
+                    return physicalPath;
                 }
             }
+
             return null;
+        }
+
+        private static string ToPhysicalPath(string assetPath)
+        {
+            assetPath = assetPath.Replace('\\', '/');
+            var packageInfo = UnityEditor.PackageManager.PackageInfo.FindForAssetPath(assetPath);
+            if (packageInfo == null)
+            {
+                return Path.GetFullPath(assetPath);
+            }
+
+            var packageAssetPath = packageInfo.assetPath.Replace('\\', '/').TrimEnd('/');
+            var relative = assetPath.StartsWith(packageAssetPath + "/") ? assetPath.Substring(packageAssetPath.Length + 1) : assetPath;
+            return Path.Combine(packageInfo.resolvedPath, relative);
         }
     }
 }

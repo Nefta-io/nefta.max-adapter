@@ -14,11 +14,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		7nC/PoRzb1/pApq7MGMmzPjkJLI=
+		TNCVBmqs0lJGb35hjxiyV+fszW8=
 		</data>
 		<key>Modules/NeftaSDK.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		gwIFp5h0cpTbpPuE3p30y+b7bY8=
+		Wu7L1mLfWjopxyAGz3TIBuRK8Ws=
 		</data>
 		<key>Modules/NeftaSDK.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
@@ -34,7 +34,7 @@
 		</data>
 		<key>Modules/NeftaSDK.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		I5POlBq6u4TJVVwTjGcIea0qdlo=
+		39HBCJFPTCaidmVWuT7iIg59EiE=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -65,7 +65,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			QGjtcjKzVeapO4o2mGHEr1enx6ZWamP7OI6nP5KENYo=
+			BxTK1pezs9EqwwEdgbO0nMZ1oMJivgvhYl7zMyk51ik=
 			</data>
 		</dict>
 		<key>Modules/NeftaSDK.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
@@ -93,7 +93,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			xzSaH7hKv1DzGzIfXDQmdEuxoNbdIsuLF+S/Tz5m16s=
+			Mpmnimo3AK03ZtlDQueScX0Rq2pqm+DUdYaExQ43InI=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

@@ -14,11 +14,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		ZKJrMpT/Cvn5vinNLyvudhUqrQU=
+		HzuOoX+ujENLV0Sz8Jfz7NEXY30=
 		</data>
 		<key>Modules/NeftaSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		mdtxzYxmT5vZAEsx2FNLarz6QSc=
+		mxwiv4Vbj/WdpRyOKuGJEkvcd0U=
 		</data>
 		<key>Modules/NeftaSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -34,11 +34,11 @@
 		</data>
 		<key>Modules/NeftaSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		6UagwiCiQfXYZuOU2bvdHoseg1M=
+		PoZVbZ52sMB2SoC/4y8sp8lqZoM=
 		</data>
 		<key>Modules/NeftaSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		mdtxzYxmT5vZAEsx2FNLarz6QSc=
+		mxwiv4Vbj/WdpRyOKuGJEkvcd0U=
 		</data>
 		<key>Modules/NeftaSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -54,7 +54,7 @@
 		</data>
 		<key>Modules/NeftaSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		bFcA4Gb5KBH/O1RK8M71DuOW75Y=
+		JIyfdrs36c57tqieTqDQ71oDhDI=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -85,7 +85,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			+TXKD5Pa/oMYXA0ZvltgOsmoBKJTm2dWm8LlakVyWWA=
+			uevpGGPJIH3KNDFpI4a9acRE7imgEii0rhD4F+/+qGk=
 			</data>
 		</dict>
 		<key>Modules/NeftaSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -113,14 +113,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			w6hGmk/MG4MvFda2xOix09c23hAd9RaqV0D94Pxw8j8=
+			VlnA/r8Ropsg25TNlACP6BwiASFCZe4V+oO0hAKIWxI=
 			</data>
 		</dict>
 		<key>Modules/NeftaSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			+TXKD5Pa/oMYXA0ZvltgOsmoBKJTm2dWm8LlakVyWWA=
+			uevpGGPJIH3KNDFpI4a9acRE7imgEii0rhD4F+/+qGk=
 			</data>
 		</dict>
 		<key>Modules/NeftaSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -148,7 +148,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			zX//X2vSUQ/EDuy++XFy6J6xdHHIkyWYDFa/FH2IgTA=
+			e2Uj+kHLSr7PlfxFeOM9QCCHTw9XUzDs/+LdcD2gOeU=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
